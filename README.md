@@ -1,4 +1,4 @@
-<p><img src="hero.svg" width="100%" alt="Mostafa Fakhry, AI engineer and full-stack developer in Cairo. What have you built? AI products, from the model to the server they run on: BKOTT, Bayan AI, StarRoute, Taweel AI, a RAG engine and Bykii AI Factory."></p>
+<p><img src="hero.svg" width="100%" alt="Mostafa Fakhry, AI engineer and full-stack developer in Cairo. Six projects stand as a skyline over the Nile: BKOTT, Bayan AI, StarRoute, Taweel AI, RAG Engine and Bykii AI Factory."></p>
 
 <p>
 <a href="mailto:mostafatahafakhry01@gmail.com"><img src="btn-email.svg" height="42" alt="Email me"></a>
@@ -12,7 +12,7 @@ I take AI products from idea to production: model services, RAG pipelines, fine-
 
 I freelance on Khamsat and Mostaql, and I'm open to **freelance projects, AI/ML internships and research collaborations**.
 
-## The sources
+## The skyline, one building at a time
 
 <a id="bkott" href="https://bkott.com"><img src="bkott.svg" width="100%" alt="1. BKOTT: the AI behind a live Arabic and English marketplace"></a>
 
@@ -82,9 +82,16 @@ The reusable service behind Bayan AI, running over 100k+ chunks. Swap the LLM, e
 
 Claude Code agents write the PRD, architecture and sprint plan, then build, push and deploy the app. A sprint ships only if the build, the tests and a live smoke test all pass. Anything blocked is never merged.
 
-## What I use, and where I used it
+## How the products are wired
 
-The numbers point back to the projects above.
+Each line is a product. Each stop is something it runs on.
+
+<p><img src="stack-map.svg" width="100%" alt="Metro map of the stack. BKOTT: React, NestJS, FastAPI, OpenAI, pgvector, Docker. Bayan AI: React, Express, FastAPI, OpenAI, pgvector, Docker. StarRoute: React, Express, MongoDB, Docker. RAG Engine: FastAPI, OpenAI, pgvector, Docker. Taweel AI: FastAPI, pgvector, Hostinger. Bykii: FastAPI, Claude Code, systemd."></p>
+
+<details>
+<summary><b>My full toolbox, and where I used each part</b></summary>
+
+<br>
 
 | Area | Tools | Used in |
 |:--|:--|:--|
@@ -98,7 +105,16 @@ The numbers point back to the projects above.
 | **Fine-tuning** | LoRA, Qwen2.5, LLaMA-Factory, Transformers, W&B | [Arabic news model](#more-work) |
 | **Automation** | n8n, WhatsApp API, Telegram API, Zoom API, Playwright | <a href="#bkott"><img src="cite-1.svg" width="24" alt="1"></a> <a href="#starroute"><img src="cite-3.svg" width="24" alt="3"></a> [and more](#more-work) |
 
+</details>
+
 ## More work
+
+<p>
+<a href="https://github.com/nexxusMostaFA/Football-analysis-YOLO-tracker"><img src="card-football.svg" width="49%" alt="Football analysis"></a>
+<a href="https://github.com/nexxusMostaFA/N8N"><img src="card-whatsapp.svg" width="49%" alt="WhatsApp assistant"></a>
+<a href="https://github.com/nexxusMostaFA/FACE-RECOGNATION"><img src="card-face.svg" width="49%" alt="Face recognition API"></a>
+<img src="card-finetune.svg" width="49%" alt="Arabic news to JSON">
+</p>
 
 - **[Football analysis](https://github.com/nexxusMostaFA/Football-analysis-YOLO-tracker)** tracks players, referees and the ball with YOLOv8 and ByteTrack, then works out teams, speed and distance while correcting for camera movement.
 - **[WhatsApp RAG assistant](https://github.com/nexxusMostaFA/N8N)** answers text, voice, image and video messages from a company's Google Drive, built in n8n with Gemini and pgvector.
@@ -111,4 +127,4 @@ The numbers point back to the projects above.
 
 Computer Science at Cairo University, a diploma in AI and Data Science from Instant (2024), and Coursera's Machine Learning and Deep Learning specializations, in progress. I competed in the CPC programming contests in 2022 and 2023. I speak Arabic natively and work in English.
 
-Have something to build? **[mostafatahafakhry01@gmail.com](mailto:mostafatahafakhry01@gmail.com)**
+<p><a href="mailto:mostafatahafakhry01@gmail.com"><img src="footer.svg" width="100%" alt="Have something to build? Email me at mostafatahafakhry01@gmail.com"></a></p>
