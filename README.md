@@ -1,11 +1,11 @@
-<p><img src="assets/hero.svg" width="100%" alt="Mostafa Fakhry, AI engineer and full-stack developer in Cairo. What have you built? AI products, from the model to the server they run on: BKOTT, Bayan AI, StarRoute, Taweel AI, a RAG engine and Bykii AI Factory."></p>
+<p><img src="hero.svg" width="100%" alt="Mostafa Fakhry, AI engineer and full-stack developer in Cairo. What have you built? AI products, from the model to the server they run on: BKOTT, Bayan AI, StarRoute, Taweel AI, a RAG engine and Bykii AI Factory."></p>
 
 <p>
-<a href="mailto:mostafatahafakhry01@gmail.com"><img src="assets/btn-email.svg" height="42" alt="Email me"></a>
-<a href="https://wa.me/201019185390"><img src="assets/btn-whatsapp.svg" height="42" alt="WhatsApp"></a>
-<a href="https://www.linkedin.com/in/mostafa-t-fakhry-51b1a1261"><img src="assets/btn-linkedin.svg" height="42" alt="LinkedIn"></a>
-<a href="https://www.kaggle.com/mostafataha2127095"><img src="assets/btn-kaggle.svg" height="42" alt="Kaggle"></a>
-<a href="https://x.com/NexxusMostafa"><img src="assets/btn-x.svg" height="42" alt="X"></a>
+<a href="mailto:mostafatahafakhry01@gmail.com"><img src="btn-email.svg" height="42" alt="Email me"></a>
+<a href="https://wa.me/201019185390"><img src="btn-whatsapp.svg" height="42" alt="WhatsApp"></a>
+<a href="https://www.linkedin.com/in/mostafa-t-fakhry-51b1a1261"><img src="btn-linkedin.svg" height="42" alt="LinkedIn"></a>
+<a href="https://www.kaggle.com/mostafataha2127095"><img src="btn-kaggle.svg" height="42" alt="Kaggle"></a>
+<a href="https://x.com/NexxusMostafa"><img src="btn-x.svg" height="42" alt="X"></a>
 </p>
 
 I take AI products from idea to production: model services, RAG pipelines, fine-tuning and agents, plus the backend, frontend and servers around them. The first four products below are live today.
@@ -14,7 +14,7 @@ I freelance on Khamsat and Mostaql, and I'm open to **freelance projects, AI/ML 
 
 ## The sources
 
-<a id="bkott" href="https://bkott.com"><img src="assets/bkott.svg" width="100%" alt="1. BKOTT: the AI behind a live Arabic and English marketplace"></a>
+<a id="bkott" href="https://bkott.com"><img src="bkott.svg" width="100%" alt="1. BKOTT: the AI behind a live Arabic and English marketplace"></a>
 
 I designed, built and deployed the whole AI layer of this marketplace and hiring platform: 11 AI modules served by 4 FastAPI services. Search in English and it finds the Arabic listing. **[bkott.com](https://bkott.com)**
 
@@ -32,7 +32,7 @@ I designed, built and deployed the whole AI layer of this marketplace and hiring
 
 <br>
 
-<a id="bayan-ai" href="https://bayanai.com"><img src="assets/bayan.svg" width="100%" alt="2. Bayan AI: an Islamic study assistant that shows its sources"></a>
+<a id="bayan-ai" href="https://bayanai.com"><img src="bayan.svg" width="100%" alt="2. Bayan AI: an Islamic study assistant that shows its sources"></a>
 
 A bilingual assistant for the Qur'an, tafsir, hadith and fiqh, on web, Android and iOS. It answers from more than 100 classical books and cites the book, author, volume and page. **[bayanai.com](https://bayanai.com)**
 
@@ -49,7 +49,7 @@ A bilingual assistant for the Qur'an, tafsir, hadith and fiqh, on web, Android a
 
 <br>
 
-<a id="starroute" href="https://starroutemath.com"><img src="assets/starroute.svg" width="100%" alt="3. StarRoute: a live math school whose video adapts to weak internet"></a>
+<a id="starroute" href="https://starroutemath.com"><img src="starroute.svg" width="100%" alt="3. StarRoute: a live math school whose video adapts to weak internet"></a>
 
 A bilingual learning platform for high-school math that I built and run, with real students in it. It handles live classes, recordings, exams, attendance and messages to parents. **[starroutemath.com](https://starroutemath.com)**
 
@@ -66,19 +66,19 @@ A bilingual learning platform for high-school math that I built and run, with re
 
 <br>
 
-<a id="taweel-ai" href="https://taweelai.com"><img src="assets/taweel.svg" width="100%" alt="4. Taweel AI: Islamic dream interpretation, backed by semantic search"></a>
+<a id="taweel-ai" href="https://taweelai.com"><img src="taweel.svg" width="100%" alt="4. Taweel AI: Islamic dream interpretation, backed by semantic search"></a>
 
 A full product built from scratch: RAG backend, frontend, accounts, subscription payments and deployment. FastAPI, PostgreSQL and pgvector. **[taweelai.com](https://taweelai.com)**
 
 <br>
 
-<p><img id="rag-engine" src="assets/rag-engine.svg" width="100%" alt="5. RAG Engine: cited answers over any document collection"></p>
+<p><img id="rag-engine" src="rag-engine.svg" width="100%" alt="5. RAG Engine: cited answers over any document collection"></p>
 
 The reusable service behind Bayan AI, running over 100k+ chunks. Swap the LLM, embeddings or vector store (pgvector, Qdrant, Pinecone) per project. A benchmark harness picks the best setup for each dataset, and a red-team suite checks its prompt-injection defences.
 
 <br>
 
-<p><img id="bykii" src="assets/bykii.svg" width="100%" alt="6. Bykii AI Factory: agents that turn a client brief into a deployed app"></p>
+<p><img id="bykii" src="bykii.svg" width="100%" alt="6. Bykii AI Factory: agents that turn a client brief into a deployed app"></p>
 
 Claude Code agents write the PRD, architecture and sprint plan, then build, push and deploy the app. A sprint ships only if the build, the tests and a live smoke test all pass. Anything blocked is never merged.
 
@@ -88,15 +88,15 @@ The numbers point back to the projects above.
 
 | Area | Tools | Used in |
 |:--|:--|:--|
-| **LLMs and agents** | OpenAI, Gemini, Mistral, Groq, Claude Code, LangChain | <a href="#bkott"><img src="assets/cite-1.svg" width="24" alt="1"></a> <a href="#bayan-ai"><img src="assets/cite-2.svg" width="24" alt="2"></a> <a href="#rag-engine"><img src="assets/cite-5.svg" width="24" alt="5"></a> <a href="#bykii"><img src="assets/cite-6.svg" width="24" alt="6"></a> |
-| **Retrieval** | pgvector, Qdrant, Pinecone, BM25, rank fusion, reranking | <a href="#bkott"><img src="assets/cite-1.svg" width="24" alt="1"></a> <a href="#bayan-ai"><img src="assets/cite-2.svg" width="24" alt="2"></a> <a href="#taweel-ai"><img src="assets/cite-4.svg" width="24" alt="4"></a> <a href="#rag-engine"><img src="assets/cite-5.svg" width="24" alt="5"></a> |
-| **Backend** | FastAPI, NestJS, Express, Flask, Drizzle | <a href="#bkott"><img src="assets/cite-1.svg" width="24" alt="1"></a> <a href="#bayan-ai"><img src="assets/cite-2.svg" width="24" alt="2"></a> <a href="#starroute"><img src="assets/cite-3.svg" width="24" alt="3"></a> <a href="#taweel-ai"><img src="assets/cite-4.svg" width="24" alt="4"></a> <a href="#rag-engine"><img src="assets/cite-5.svg" width="24" alt="5"></a> <a href="#bykii"><img src="assets/cite-6.svg" width="24" alt="6"></a> |
-| **Web and mobile** | React, TypeScript, Vite, Redux Toolkit, Capacitor | <a href="#bkott"><img src="assets/cite-1.svg" width="24" alt="1"></a> <a href="#bayan-ai"><img src="assets/cite-2.svg" width="24" alt="2"></a> <a href="#starroute"><img src="assets/cite-3.svg" width="24" alt="3"></a> |
-| **Data** | PostgreSQL, MongoDB, Redis, Supabase, Oracle SQL | <a href="#bkott"><img src="assets/cite-1.svg" width="24" alt="1"></a> <a href="#bayan-ai"><img src="assets/cite-2.svg" width="24" alt="2"></a> <a href="#starroute"><img src="assets/cite-3.svg" width="24" alt="3"></a> <a href="#taweel-ai"><img src="assets/cite-4.svg" width="24" alt="4"></a> |
-| **Operations** | Docker, Nginx, Linux, Cloudflare, GitHub Actions, k6, Sentry | <a href="#bkott"><img src="assets/cite-1.svg" width="24" alt="1"></a> <a href="#bayan-ai"><img src="assets/cite-2.svg" width="24" alt="2"></a> <a href="#starroute"><img src="assets/cite-3.svg" width="24" alt="3"></a> <a href="#bykii"><img src="assets/cite-6.svg" width="24" alt="6"></a> |
+| **LLMs and agents** | OpenAI, Gemini, Mistral, Groq, Claude Code, LangChain | <a href="#bkott"><img src="cite-1.svg" width="24" alt="1"></a> <a href="#bayan-ai"><img src="cite-2.svg" width="24" alt="2"></a> <a href="#rag-engine"><img src="cite-5.svg" width="24" alt="5"></a> <a href="#bykii"><img src="cite-6.svg" width="24" alt="6"></a> |
+| **Retrieval** | pgvector, Qdrant, Pinecone, BM25, rank fusion, reranking | <a href="#bkott"><img src="cite-1.svg" width="24" alt="1"></a> <a href="#bayan-ai"><img src="cite-2.svg" width="24" alt="2"></a> <a href="#taweel-ai"><img src="cite-4.svg" width="24" alt="4"></a> <a href="#rag-engine"><img src="cite-5.svg" width="24" alt="5"></a> |
+| **Backend** | FastAPI, NestJS, Express, Flask, Drizzle | <a href="#bkott"><img src="cite-1.svg" width="24" alt="1"></a> <a href="#bayan-ai"><img src="cite-2.svg" width="24" alt="2"></a> <a href="#starroute"><img src="cite-3.svg" width="24" alt="3"></a> <a href="#taweel-ai"><img src="cite-4.svg" width="24" alt="4"></a> <a href="#rag-engine"><img src="cite-5.svg" width="24" alt="5"></a> <a href="#bykii"><img src="cite-6.svg" width="24" alt="6"></a> |
+| **Web and mobile** | React, TypeScript, Vite, Redux Toolkit, Capacitor | <a href="#bkott"><img src="cite-1.svg" width="24" alt="1"></a> <a href="#bayan-ai"><img src="cite-2.svg" width="24" alt="2"></a> <a href="#starroute"><img src="cite-3.svg" width="24" alt="3"></a> |
+| **Data** | PostgreSQL, MongoDB, Redis, Supabase, Oracle SQL | <a href="#bkott"><img src="cite-1.svg" width="24" alt="1"></a> <a href="#bayan-ai"><img src="cite-2.svg" width="24" alt="2"></a> <a href="#starroute"><img src="cite-3.svg" width="24" alt="3"></a> <a href="#taweel-ai"><img src="cite-4.svg" width="24" alt="4"></a> |
+| **Operations** | Docker, Nginx, Linux, Cloudflare, GitHub Actions, k6, Sentry | <a href="#bkott"><img src="cite-1.svg" width="24" alt="1"></a> <a href="#bayan-ai"><img src="cite-2.svg" width="24" alt="2"></a> <a href="#starroute"><img src="cite-3.svg" width="24" alt="3"></a> <a href="#bykii"><img src="cite-6.svg" width="24" alt="6"></a> |
 | **Vision and ML** | PyTorch, TensorFlow, Keras, YOLOv8, OpenCV, scikit-learn | [Repositories below](#more-work) |
 | **Fine-tuning** | LoRA, Qwen2.5, LLaMA-Factory, Transformers, W&B | [Arabic news model](#more-work) |
-| **Automation** | n8n, WhatsApp API, Telegram API, Zoom API, Playwright | <a href="#bkott"><img src="assets/cite-1.svg" width="24" alt="1"></a> <a href="#starroute"><img src="assets/cite-3.svg" width="24" alt="3"></a> [and more](#more-work) |
+| **Automation** | n8n, WhatsApp API, Telegram API, Zoom API, Playwright | <a href="#bkott"><img src="cite-1.svg" width="24" alt="1"></a> <a href="#starroute"><img src="cite-3.svg" width="24" alt="3"></a> [and more](#more-work) |
 
 ## More work
 
